@@ -1,1 +1,1 @@
-Desenvolvido por *Bernardo Amorim*, *Felipe Maia*, *Lucas Gomes*, *Olavo Sampaio*, *Varlen Pavani*
+Projeto desenvolvido por *Bernardo A.*, *Felipe M.*, *Lucas G.*, *Olavo S.* e *Varlen P.*
