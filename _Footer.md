@@ -1,0 +1,1 @@
+Desenvolvido por *Bernardo Amorim*, *Felipe Maia*, *Lucas Gomes*, *Olavo Sampaio*, *Varlen Pavani*
