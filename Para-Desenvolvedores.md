@@ -1,3 +1,5 @@
+Esta seção é direcionada aos desenvolvedores, contendo informações relacionadas à codificação da aplicação.
+
 ### Python
 * [Virtual Envs](http://docs.python-guide.org/en/latest/dev/virtualenvs/) 
 * [Flask](http://flask.pocoo.org/) 
