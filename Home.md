@@ -1,5 +1,5 @@
-Bem vindo à Wiki do Grupo Paraguai!
+Bem vindo(a) à Wiki do grupo Paraguai! Nosso projeto é o Sistema de Agendamento de Recursos da UFRJ.
 
-O projeto do grupo é o Sistema de Agendamento de Recursos UFRJ
+Na página 'Artefatos', você encontrará links públicos para os documentos do projeto de software.
 
-Os artefatos/documentação do projeto encontra-se na página Artefatos da Wiki
+Na página 'Para Desenvolvedores', você encontrará informações a respeito da configuração do ambiente de desenvolvimento, assim como tutoriais de referência para o projeto.
