@@ -17,7 +17,7 @@
   6. A API REST pode ser explorada através de http://0.0.0.0:3000/explorer quando o serviço estiver rodando.
 
 ### API REST
-  1. **GET** http://0.0.0.0:3000/ApiStatus retorna o estado do servidor
+  * **GET** http://0.0.0.0:3000/ApiStatus retorna o estado do servidor
 ```
     {
         started : Horário de inicio da API no formato ISO8601,
@@ -25,7 +25,7 @@
     }
 ```
 
-  2. **GET** http://0.0.0.0:3000/api/Dados retorna os dados de todos os usuários
+  * **GET** http://0.0.0.0:3000/api/Dados retorna os dados de todos os usuários
 ```
 {
         "CPF": string,
@@ -40,14 +40,14 @@
         "id": inteiro
 }
 ```
-  3. **GET** `http://0.0.0.0:3000/api/Dados/<id>` retorna o dado de um usuário específico aonde `<id>` é um inteiro
-  4. **GET** `http://0.0.0.0:3000/api/Dados?filter=<filtro>` pode ser utilizado para buscar ou retornar uma entrada específica aonde `<filtro>` pode ser um JSON como o abaixo [codificado para url](http://www.w3schools.com/tags/ref_urlencode.asp)
-`
+  * **GET** `http://0.0.0.0:3000/api/Dados/<id>` retorna o dado de um usuário específico aonde `<id>` é um inteiro
+  * **GET** `http://0.0.0.0:3000/api/Dados?filter=<filtro>` pode ser utilizado para buscar ou retornar uma entrada específica aonde `<filtro>` pode ser um JSON como o abaixo [codificado para url](http://www.w3schools.com/tags/ref_urlencode.asp)
+```
     {"where": { "ProfessorVisitante":true} }
-`
-    A referência completa para filtros pode ser encontrada em https://loopback.io/doc/en/lb2/Querying-data.html#using-stringified-json-in-rest-queries
-  5. Outras chamadas podem ser vistas através do explorer ( http://0.0.0.0:3000/explorer )
-  6. Outro Endpoint implementado é a [autenticação](https://loopback.io/doc/en/lb2/Introduction-to-User-model-authentication.html) de usuário. Essa autenticação pode ser feita através de um **POST** para `/api/Users/login` contendo:
+```
+ A referência completa para filtros pode ser encontrada em https://loopback.io/doc/en/lb2/Querying-data.html#using-stringified-json-in-rest-queries
+  * Outras chamadas podem ser vistas através do explorer ( http://0.0.0.0:3000/explorer )
+  * Outro Endpoint implementado é a [autenticação](https://loopback.io/doc/en/lb2/Introduction-to-User-model-authentication.html) de usuário. Essa autenticação pode ser feita através de um **POST** para `/api/Users/login` contendo:
 ```
 {
      "email": "ffarzat@cos.ufrj.br",
