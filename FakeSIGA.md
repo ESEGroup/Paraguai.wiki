@@ -41,7 +41,7 @@
 }
 ```
   3. **GET** `http://0.0.0.0:3000/api/Dados/<id>` retorna o dado de um usuário específico aonde `<id>` é um inteiro
-  4. **GET** `http://0.0.0.0:3000/api/Dados?filter=<filtro>` pode ser utilizado para buscar ou retornar uma entrada específica aonde `<filtro>` pode ser um JSON como o abaixo [http://www.w3schools.com/tags/ref_urlencode.asp](codificado para URL)
+  4. **GET** `http://0.0.0.0:3000/api/Dados?filter=<filtro>` pode ser utilizado para buscar ou retornar uma entrada específica aonde `<filtro>` pode ser um JSON como o abaixo [codificado para url](http://www.w3schools.com/tags/ref_urlencode.asp)
 `
     {"where": { "ProfessorVisitante":true} }
 `
